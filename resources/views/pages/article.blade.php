@@ -45,7 +45,9 @@
     <div class="container">
         <div class="cta-box bg-sky">
             <h2>{{ __('Find the right :brand product', ['brand' => brand()]) }}</h2>
-            <p class="text-intro">{{ __('Ask your pharmacist, and discover the formats for every age.') }}</p>
+            @if (filled($ctaIntro = __('Ask your pharmacist, and discover the formats for every age.')))
+                <p class="text-intro">{{ $ctaIntro }}</p>
+            @endif
             <div class="cta-box__buttons">
                 <a class="btn btn--pink" href="{{ route('products') }}">{{ __('Our products') }}</a>
                 <a class="btn btn--outline" href="{{ route('where-to-buy') }}">{{ setting('header.where_to_buy', __('Where to buy')) }}</a>

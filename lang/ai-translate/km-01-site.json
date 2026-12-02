@@ -5,7 +5,7 @@
     },
     "s|site.meta_description": {
         "en": "Probiotic yeast for everyday gut health: discover the {brand} range, gut health advice and where to buy.",
-        "km": "មេដំបែប្រូបាយអូទិកសម្រាប់ថែរក្សាសុខភាពពោះវៀនប្រចាំថ្ងៃ៖ ស្វែងយល់ពីផលិតផល {brand} ដំបូន្មានស្តីពីសុខភាពពោះវៀន និងទីកន្លែងដែលអាចទិញបាន។"
+        "km": "ប្រូបាយអូទិកប្រភេទផ្សិតសម្រាប់ថែរក្សាសុខភាពពោះវៀនប្រចាំថ្ងៃ៖ ស្វែងយល់ពីផលិតផល {brand} ដំបូន្មានស្តីពីសុខភាពពោះវៀន និងទីកន្លែងដែលអាចទិញបាន។"
     },
     "s|header.where_to_buy": {
         "en": "Where to buy",
@@ -53,11 +53,11 @@
     },
     "t|NavItem|46|label": {
         "en": "Our products",
-        "km": "ផលិតផលរបស់យើង"
+        "km": "ផលិតផល"
     },
     "t|NavItem|46|description": {
         "en": "Discover the {brand} probiotic yeast range.",
-        "km": "ស្វែងយល់ពីផលិតផលមេដំបែប្រូបាយអូទិក {brand}។"
+        "km": "ស្វែងយល់ពីផលិតផលប្រូបាយអូទិកប្រភេទផ្សិត {brand}។"
     },
     "t|NavItem|46|cta_label": {
         "en": "Discover our range",
@@ -77,23 +77,23 @@
     },
     "t|NavItem|50|label": {
         "en": "Our uniqueness",
-        "km": "ភាពពិសេសរបស់យើង"
+        "km": "ភាពពិសេស"
     },
     "t|NavItem|51|label": {
         "en": "Our news",
-        "km": "ព័ត៌មានរបស់យើង"
+        "km": "ព័ត៌មាន"
     },
     "t|NavItem|52|label": {
         "en": "About us",
-        "km": "អំពីយើង"
+        "km": "អំពី ប៊ីយ៉ូហ្វ្លរ័"
     },
     "t|Category|1|name": {
         "en": "Our products",
-        "km": "ផលិតផលរបស់យើង"
+        "km": "ផលិតផល"
     },
     "t|Category|1|description": {
         "en": "The full probiotic yeast range.",
-        "km": "ផលិតផលមេដំបែប្រូបាយអូទិកទាំងអស់។"
+        "km": "ផលិតផលប្រូបាយអូទិកប្រភេទផ្សិតទាំងអស់។"
     },
     "t|Category|2|name": {
         "en": "Capsules",
@@ -249,7 +249,7 @@
     },
     "t|Page|1|title": {
         "en": "About us",
-        "km": "អំពីយើង"
+        "km": "អំពី ប៊ីយ៉ូហ្វ្លរ័"
     },
     "t|Page|1|subtitle": {
         "en": "Bioflor® is a probiotic brand developed by Biocodex and distributed in Cambodia by PPM.",
@@ -309,11 +309,11 @@
     },
     "t|Page|8|title": {
         "en": "Our products",
-        "km": "ផលិតផលរបស់យើង"
+        "km": "ផលិតផល"
     },
     "t|Page|8|meta_description": {
         "en": "The {brand} probiotic yeast range: sachets and capsules.",
-        "km": "ផលិតផលមេដំបែប្រូបាយអូទិក {brand} មានទម្រង់ជាកញ្ចប់ម្សៅ និងកាបស៊ុល។"
+        "km": "ផលិតផលប្រូបាយអូទិកប្រភេទផ្សិត {brand} មានទម្រង់ជាកញ្ចប់ម្សៅ និងកាបស៊ុល។"
     },
     "t|Page|9|title": {
         "en": "Gut health",
@@ -325,15 +325,15 @@
     },
     "t|Page|10|title": {
         "en": "Our uniqueness",
-        "km": "ភាពពិសេសរបស់យើង"
+        "km": "ភាពពិសេស"
     },
     "t|Page|10|meta_description": {
         "en": "What makes a probiotic yeast different, and the science behind it.",
-        "km": "អ្វីដែលធ្វើឱ្យប្រូបាយអូទិកប្រភេទមេដំបែមានលក្ខណៈខុសប្លែក និងមូលដ្ឋានវិទ្យាសាស្ត្រដែលគាំទ្រផលិតផលនេះ។"
+        "km": "អ្វីដែលធ្វើឱ្យប្រូបាយអូទិកប្រភេទផ្សិតមានលក្ខណៈខុសប្លែក និងមូលដ្ឋានវិទ្យាសាស្ត្រដែលគាំទ្រផលិតផលនេះ។"
     },
     "t|Page|11|title": {
         "en": "Our news",
-        "km": "ព័ត៌មានរបស់យើង"
+        "km": "ព័ត៌មាន"
     },
     "t|Page|11|meta_description": {
         "en": "News, seasonal advice and research highlights.",

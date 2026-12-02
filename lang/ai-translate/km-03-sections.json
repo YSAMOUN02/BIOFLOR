@@ -1,15 +1,15 @@
 {
     "p|418|breadcrumb": {
         "en": "About us",
-        "km": "អំពីយើង"
+        "km": "អំពី ប៊ីយ៉ូហ្វ្លរ័"
     },
     "p|418|title": {
         "en": "About us",
-        "km": "អំពីយើង"
+        "km": "អំពី ប៊ីយ៉ូហ្វ្លរ័"
     },
     "p|418|text": {
         "en": "<p>Bioflor® is a probiotic brand developed by Biocodex, a French pharmaceutical company specializing in microbiota health.</p><p>Bioflor® contains <em>Saccharomyces boulardii</em> CNCM I-745, a well-researched probiotic yeast.</p><p>In Cambodia, Bioflor® is distributed by PPM, committed to improving access to trusted healthcare products and supporting digestive health.</p>",
-        "km": "<p>Bioflor® គឺជាម៉ាកប្រូបាយអូទិកដែលបង្កើតឡើងដោយ Biocodex ដែលជាក្រុមហ៊ុនឱសថបារាំង ជំនាញខាងសុខភាពមីក្រូប៊ីយ៉ូតា។</p><p>Bioflor® មានផ្ទុក <em>Saccharomyces boulardii</em> CNCM I-745 ដែលជាមេដំបែប្រូបាយអូទិកដែលត្រូវបានស្រាវជ្រាវយ៉ាងទូលំទូលាយ។</p><p>នៅកម្ពុជា Bioflor® ត្រូវបានចែកចាយដោយ PPM Pharma ដែលប្តេជ្ញាបង្កើនលទ្ធភាពទទួលបានផលិតផលថែទាំសុខភាពដែលគួរឱ្យទុកចិត្ត និងគាំទ្រសុខភាពប្រព័ន្ធរំលាយអាហារ។</p>"
+        "km": "<p>ប៊ីយ៉ូហ្វ្លរ័ (BIOFLOR) គឺជាប្រូបាយអូទិកផ្សិតពិសេសម្យ៉ាងដែលបង្កើតឡើងដោយ Biocodex ដែលជាក្រុមហ៊ុនឱសថបារាំង ជំនាញខាងសុខភាពមីក្រូប៊ីយ៉ូតា។</p><p>Bioflor® មានផ្ទុក <em>Saccharomyces boulardii</em> CNCM I-745 ដែលជាប្រូបាយអូទិកប្រភេទផ្សិតដែលត្រូវបានស្រាវជ្រាវយ៉ាងទូលំទូលាយ។</p><p>នៅកម្ពុជា Bioflor® ត្រូវបានចែកចាយដោយ PPM Pharma ដែលប្តេជ្ញាបង្កើនលទ្ធភាពទទួលបានផលិតផលថែទាំសុខភាពដែលគួរឱ្យទុកចិត្ត និងគាំទ្រសុខភាពប្រព័ន្ធរំលាយអាហារ។</p>"
     },
     "p|419|html": {
         "en": "<h2>Our mission</h2>",
@@ -37,7 +37,7 @@
     },
     "p|420|items.1.text": {
         "en": "Biocodex was established in France to develop and commercialize the probiotic yeast.",
-        "km": "Biocodex ត្រូវបានបង្កើតឡើងនៅប្រទេសបារាំង ដើម្បីអភិវឌ្ឍ និងធ្វើពាណិជ្ជកម្មមេដំបែប្រូបាយអូទិកនេះ។"
+        "km": "Biocodex ត្រូវបានបង្កើតឡើងនៅប្រទេសបារាំង ដើម្បីអភិវឌ្ឍ និងធ្វើពាណិជ្ជកម្មប្រូបាយអូទិកប្រភេទផ្សិតនេះ។"
     },
     "p|420|items.2.title": {
         "en": "Medical milestone",
@@ -177,7 +177,7 @@
     },
     "p|370|slides.0.text": {
         "en": "<p>{brand}, a probiotic yeast for everyday gut comfort.</p><p>It helps protect and restore the balance of your gut microbiota.<sup>1</sup></p>",
-        "km": "<p>{brand} មេដំបែប្រូបាយអូទិកសម្រាប់ផាសុកភាពពោះវៀនប្រចាំថ្ងៃ។</p><p>វាជួយការពារ និងស្តារតុល្យភាពនៃមីក្រូប៊ីយ៉ូតាពោះវៀនរបស់អ្នក។<sup>1</sup></p>"
+        "km": "<p>{brand} ប្រូបាយអូទិកប្រភេទផ្សិតសម្រាប់ផាសុកភាពពោះវៀនប្រចាំថ្ងៃ។</p><p>វាជួយការពារ និងស្តារតុល្យភាពនៃមីក្រូប៊ីយ៉ូតាពោះវៀនរបស់អ្នក។<sup>1</sup></p>"
     },
     "p|370|slides.0.cta_label": {
         "en": "Explore now",
@@ -209,7 +209,7 @@
     },
     "p|372|title": {
         "en": "A probiotic yeast for the whole family",
-        "km": "មេដំបែប្រូបាយអូទិកសម្រាប់ក្រុមគ្រួសារទាំងមូល"
+        "km": "ប្រូបាយអូទិកប្រភេទផ្សិតសម្រាប់ក្រុមគ្រួសារទាំងមូល"
     },
     "p|372|text": {
         "en": "{brand} helps support gut health at every age by protecting and restoring the gut microbiota.<sup>1</sup>",
@@ -253,7 +253,7 @@
     },
     "p|375|items.1.title": {
         "en": "Antibiotic-associated colitis and diarrhoea",
-        "km": "ការរលាកពោះវៀនធំ និងរាគរូស ដែលទាក់ទងនឹងថ្នាំអង់ទីប៊ីយោទិក"
+        "km": "ការរលាកពោះវៀនធំ និងរាគរូស ដែលទាក់ទងនឹងថ្នាំអង់ទីប៊ីយ៉ូទិក"
     },
     "p|375|items.2.title": {
         "en": "Preventing <em>Clostridium difficile</em> recurrence, with vancomycin/<wbr>metronidazole",
@@ -289,7 +289,7 @@
     },
     "p|376|cards.1.title": {
         "en": "Meet the yeast behind {brand}",
-        "km": "ស្គាល់មេដំបែនៅពីក្រោយ {brand}"
+        "km": "ស្គាល់ផ្សិតនៅពីក្រោយ {brand}"
     },
     "p|376|cards.1.text": {
         "en": "Discover <em>Saccharomyces boulardii</em> CNCM I-745 and how it helps keep your gut microbiota in balance.",
@@ -337,7 +337,7 @@
     },
     "p|381|title": {
         "en": "About us",
-        "km": "អំពីយើង"
+        "km": "អំពី ប៊ីយ៉ូហ្វ្លរ័"
     },
     "p|381|text": {
         "en": "<p>Meet the company behind {brand}: its history, its research and its commitment to health.</p>",
@@ -361,11 +361,11 @@
     },
     "p|407|title": {
         "en": "Our news",
-        "km": "ព័ត៌មានរបស់យើង"
+        "km": "ព័ត៌មាន"
     },
     "p|408|title": {
         "en": "Our news",
-        "km": "ព័ត៌មានរបស់យើង"
+        "km": "ព័ត៌មាន"
     },
     "p|408|subtitle": {
         "en": "Seasonal advice, nutrition ideas and research highlights about gut health.",
@@ -533,7 +533,7 @@
     },
     "p|383|title": {
         "en": "Our products",
-        "km": "ផលិតផលរបស់យើង"
+        "km": "ផលិតផល ប៊ីយ៉ូហ្វ្លរ័ (BIOFLOR)"
     },
     "p|383|text": {
         "en": "Find the {brand} format that suits you and your family.",
@@ -541,7 +541,7 @@
     },
     "p|384|title": {
         "en": "One probiotic yeast, two formats",
-        "km": "មេដំបែប្រូបាយអូទិកមួយ ក្នុងទម្រង់ពីរ"
+        "km": "ប៊ីយ៉ូហ្វ្លរ័ (BIOFLOR) ជាប្រូបាយអូទិក ប្រភេទផ្សិត មានពីរទម្រង់"
     },
     "p|384|text": {
         "en": "Sachets or capsules — choose the one that fits your routine.",
@@ -573,7 +573,7 @@
     },
     "p|387|items.1.title": {
         "en": "Antibiotic-associated colitis and diarrhoea",
-        "km": "ការរលាកពោះវៀនធំ និងរាគរូស ដែលទាក់ទងនឹងថ្នាំអង់ទីប៊ីយោទិក"
+        "km": "ការរលាកពោះវៀនធំ និងរាគរូស ដែលទាក់ទងនឹងថ្នាំអង់ទីប៊ីយ៉ូទិក"
     },
     "p|387|items.2.title": {
         "en": "Preventing <em>Clostridium difficile</em> recurrence, with vancomycin/<wbr>metronidazole",
@@ -601,7 +601,7 @@
     },
     "p|388|cards.1.title": {
         "en": "Meet the yeast behind {brand}",
-        "km": "ស្គាល់មេដំបែនៅពីក្រោយ {brand}"
+        "km": "ស្គាល់ផ្សិតនៅពីក្រោយ {brand}"
     },
     "p|388|cards.1.text": {
         "en": "Discover <em>Saccharomyces boulardii</em> CNCM I-745 and how it helps keep your gut microbiota in balance.",
@@ -625,15 +625,15 @@
     },
     "p|401|title": {
         "en": "Our uniqueness",
-        "km": "ភាពពិសេសរបស់យើង"
+        "km": "ភាពពិសេស"
     },
     "p|402|title": {
         "en": "Our uniqueness",
-        "km": "ភាពពិសេសរបស់យើង"
+        "km": "ភាពពិសេស"
     },
     "p|402|subtitle": {
         "en": "A probiotic yeast, studied for decades, that works differently from bacterial probiotics.",
-        "km": "មេដំបែប្រូបាយអូទិកដែលត្រូវបានសិក្សាអស់ជាច្រើនទសវត្សរ៍ ដែលដំណើរការខុសពីប្រូបាយអូទិកបាក់តេរី។"
+        "km": "ប្រូបាយអូទិកប្រភេទផ្សិតដែលត្រូវបានសិក្សាអស់ជាច្រើនទសវត្សរ៍ ដែលដំណើរការខុសពីប្រូបាយអូទិកបាក់តេរី។"
     },
     "p|402|width": {
         "en": "md",
@@ -641,11 +641,11 @@
     },
     "p|403|title": {
         "en": "What makes our yeast different",
-        "km": "អ្វីដែលធ្វើឱ្យមេដំបែរបស់យើងខុសប្លែក"
+        "km": "អ្វីដែលធ្វើឱ្យផ្សិតរបស់យើងខុសប្លែក"
     },
     "p|403|items.0.title": {
         "en": "A yeast, not a bacterium",
-        "km": "មេដំបែ មិនមែនបាក់តេរី"
+        "km": "ផ្សិត មិនមែនបាក់តេរី"
     },
     "p|403|items.0.text": {
         "en": "A different kind of probiotic, with its own way of working.<sup>1</sup>",
@@ -677,7 +677,7 @@
     },
     "p|404|html": {
         "en": "<h2>A unique probiotic yeast strain</h2><p><em>Saccharomyces boulardii</em> CNCM I-745 is a specific strain. Its properties are tied to that strain, which is why the full name matters.</p><p><a class=\"btn btn--pink\" href=\"a-unique-probiotic-yeast-strain.html\">Read more</a></p>",
-        "km": "<h2>ពូជមេដំបែប្រូបាយអូទិកតែមួយគត់</h2><p><em>Saccharomyces boulardii</em> CNCM I-745 គឺជាពូជជាក់លាក់មួយ។ លក្ខណៈសម្បត្តិរបស់វាភ្ជាប់ទៅនឹងពូជនោះ ដែលជាហេតុធ្វើឱ្យឈ្មោះពេញមានសារៈសំខាន់។</p><p><a class=\"btn btn--pink\" href=\"a-unique-probiotic-yeast-strain.html\">អានបន្ថែម</a></p>"
+        "km": "<h2>ពូជប្រូបាយអូទិកប្រភេទផ្សិតតែមួយគត់</h2><p><em>Saccharomyces boulardii</em> CNCM I-745 គឺជាពូជជាក់លាក់មួយ។ លក្ខណៈសម្បត្តិរបស់វាភ្ជាប់ទៅនឹងពូជនោះ ដែលជាហេតុធ្វើឱ្យឈ្មោះពេញមានសារៈសំខាន់។</p><p><a class=\"btn btn--pink\" href=\"a-unique-probiotic-yeast-strain.html\">អានបន្ថែម</a></p>"
     },
     "p|405|title": {
         "en": "How {brand} helps",
@@ -685,7 +685,7 @@
     },
     "p|405|intro": {
         "en": "Situations where a probiotic yeast can support your gut.",
-        "km": "ស្ថានភាពដែលមេដំបែប្រូបាយអូទិកអាចគាំទ្រពោះវៀនរបស់អ្នក។"
+        "km": "ស្ថានភាពដែលប្រូបាយអូទិកប្រភេទផ្សិតអាចគាំទ្រពោះវៀនរបស់អ្នក។"
     },
     "p|406|label_show": {
         "en": "See all references",
@@ -705,7 +705,7 @@
     },
     "p|390|text": {
         "en": "<p>{product} contains <em>Saccharomyces boulardii</em> CNCM I-745, a probiotic yeast that helps restore the balance of the gut microbiota.<sup>1</sup></p>",
-        "km": "<p>{product} មាន <em>Saccharomyces boulardii</em> CNCM I-745 ដែលជាមេដំបែប្រូបាយអូទិក ជួយស្តារតុល្យភាពមីក្រូប៊ីយ៉ូតាពោះវៀន។<sup>1</sup></p>"
+        "km": "<p>{product} មាន <em>Saccharomyces boulardii</em> CNCM I-745 ដែលជាប្រូបាយអូទិកប្រភេទផ្សិត ជួយស្តារតុល្យភាពមីក្រូប៊ីយ៉ូតាពោះវៀន។<sup>1</sup></p>"
     },
     "p|390|cta_label": {
         "en": "Discover more",
@@ -713,7 +713,7 @@
     },
     "p|391|title": {
         "en": "Why choose a probiotic yeast?",
-        "km": "ហេតុអ្វីជ្រើសរើសមេដំបែប្រូបាយអូទិក?"
+        "km": "ហេតុអ្វីជ្រើសរើសប្រូបាយអូទិកប្រភេទផ្សិត?"
     },
     "p|391|intro": {
         "en": "Four reasons to choose <em>Saccharomyces boulardii</em> CNCM I-745.",
@@ -757,7 +757,7 @@
     },
     "p|392|text": {
         "en": "The same probiotic yeast in another format for your routine.",
-        "km": "មេដំបែប្រូបាយអូទិកដូចគ្នា ក្នុងទម្រង់មួយទៀតសម្រាប់ទម្លាប់របស់អ្នក។"
+        "km": "ប្រូបាយអូទិកប្រភេទផ្សិតដូចគ្នា ក្នុងទម្រង់មួយទៀតសម្រាប់ទម្លាប់របស់អ្នក។"
     },
     "p|392|cta_label": {
         "en": "See all products",

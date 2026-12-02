@@ -5,7 +5,7 @@
     },
     "t|Product|11111|short_description": {
         "en": "Probiotic yeast in single-dose sachets of powder, ready to mix into a little water.",
-        "km": "មេដំបែប្រូបាយអូទិកជាម្សៅក្នុងកញ្ចប់ដូសតែមួយ ដែលអាចលាយជាមួយទឹកបន្តិចបានភ្លាមៗ។"
+        "km": "ប្រូបាយអូទិកប្រភេទផ្សិតជាម្សៅក្នុងកញ្ចប់ដូសតែមួយ ដែលអាចលាយជាមួយទឹកបន្តិចបានភ្លាមៗ។"
     },
     "t|Product|11111|meta_description": {
         "en": "Bioflor® 250mg Sachets — Saccharomyces boulardii CNCM I-745.",
@@ -17,7 +17,7 @@
     },
     "t|Product|11118|short_description": {
         "en": "Probiotic yeast capsules, easy to take at home or on the go.",
-        "km": "កាបស៊ុលមេដំបែប្រូបាយអូទិក ងាយស្រួលប្រើនៅផ្ទះ ឬពេលធ្វើដំណើរ។"
+        "km": "កាបស៊ុលប្រូបាយអូទិកប្រភេទផ្សិត ងាយស្រួលប្រើនៅផ្ទះ ឬពេលធ្វើដំណើរ។"
     },
     "t|Product|11118|meta_description": {
         "en": "Bioflor® 250mg Capsules — Saccharomyces boulardii CNCM I-745.",
@@ -33,11 +33,11 @@
     },
     "t|ProductFaq|78|question": {
         "en": "Can I take Bioflor® with antibiotics?",
-        "km": "តើអាចប្រើ Bioflor® ជាមួយថ្នាំអង់ទីប៊ីយោទិកបានទេ?"
+        "km": "តើអាចប្រើ Bioflor® ជាមួយថ្នាំអង់ទីប៊ីយ៉ូទិកបានទេ?"
     },
     "t|ProductFaq|78|answer": {
         "en": "Yes. Bioflor® contains a probiotic yeast that can be taken with most antibiotics.",
-        "km": "បាន។ Bioflor® មានផ្ទុកមេដំបែប្រូបាយអូទិក ដែលអាចប្រើរួមជាមួយថ្នាំអង់ទីប៊ីយោទិកភាគច្រើនបាន។"
+        "km": "បាន។ Bioflor® មានផ្ទុកប្រូបាយអូទិកប្រភេទផ្សិត ដែលអាចប្រើរួមជាមួយថ្នាំអង់ទីប៊ីយ៉ូទិកភាគច្រើនបាន។"
     },
     "t|ProductFaq|79|question": {
         "en": "Is Bioflor® suitable for children?",
@@ -73,11 +73,11 @@
     },
     "t|ProductFaq|83|question": {
         "en": "Can I take Bioflor® with antibiotics?",
-        "km": "តើអាចប្រើ Bioflor® ជាមួយថ្នាំអង់ទីប៊ីយោទិកបានទេ?"
+        "km": "តើអាចប្រើ Bioflor® ជាមួយថ្នាំអង់ទីប៊ីយ៉ូទិកបានទេ?"
     },
     "t|ProductFaq|83|answer": {
         "en": "Yes. Bioflor® contains Saccharomyces boulardii CNCM I-745, a probiotic yeast that can be taken with most antibiotics.",
-        "km": "បាន។ Bioflor® មានផ្ទុក Saccharomyces boulardii CNCM I-745 ដែលជាមេដំបែប្រូបាយអូទិក ហើយអាចប្រើរួមជាមួយថ្នាំអង់ទីប៊ីយោទិកភាគច្រើនបាន។"
+        "km": "បាន។ Bioflor® មានផ្ទុក Saccharomyces boulardii CNCM I-745 ដែលជាប្រូបាយអូទិកប្រភេទផ្សិត ហើយអាចប្រើរួមជាមួយថ្នាំអង់ទីប៊ីយ៉ូទិកភាគច្រើនបាន។"
     },
     "t|ProductFaq|84|question": {
         "en": "Is Bioflor® 250 mg suitable for children?",
@@ -137,11 +137,11 @@
     },
     "t|Faq|40|question": {
         "en": "Can I take it with antibiotics?",
-        "km": "តើខ្ញុំអាចប្រើវាជាមួយថ្នាំអង់ទីប៊ីយោទិកបានទេ?"
+        "km": "តើខ្ញុំអាចប្រើវាជាមួយថ្នាំអង់ទីប៊ីយ៉ូទិកបានទេ?"
     },
     "t|Faq|40|answer": {
         "en": "<p>A yeast probiotic is commonly taken during a course, since antibacterial agents do not act on yeasts. Check the timing with your pharmacist.</p>",
-        "km": "<p>ជាទូទៅ អាចប្រើប្រូបាយអូទិកប្រភេទមេដំបែក្នុងអំឡុងពេលប្រើថ្នាំអង់ទីប៊ីយោទិកបាន ព្រោះថ្នាំប្រឆាំងបាក់តេរីមិនមានសកម្មភាពលើមេដំបែទេ។ សូមសាកសួរឱសថការីអំពីចន្លោះពេលប្រើថ្នាំ។</p>"
+        "km": "<p>ជាទូទៅ អាចប្រើប្រូបាយអូទិកប្រភេទផ្សិតក្នុងអំឡុងពេលប្រើថ្នាំអង់ទីប៊ីយ៉ូទិកបាន ព្រោះថ្នាំប្រឆាំងបាក់តេរីមិនមានសកម្មភាពលើផ្សិតទេ។ សូមសាកសួរឱសថការីអំពីចន្លោះពេលប្រើថ្នាំ។</p>"
     },
     "t|Faq|41|question": {
         "en": "What is the right dose?",
@@ -157,7 +157,7 @@
     },
     "t|Faq|42|answer": {
         "en": "<p>No. Use water or a cool drink — heat is not appropriate for a live culture.</p>",
-        "km": "<p>ទេ។ សូមលាយជាមួយទឹក ឬភេសជ្ជៈត្រជាក់។ កម្តៅមិនសមស្របសម្រាប់មេដំបែរស់ទេ។</p>"
+        "km": "<p>ទេ។ សូមលាយជាមួយទឹក ឬភេសជ្ជៈត្រជាក់។ កម្តៅមិនសមស្របសម្រាប់ផ្សិតរស់ទេ។</p>"
     },
     "t|Faq|43|question": {
         "en": "What if I miss a dose?",
@@ -209,7 +209,7 @@
     },
     "a|11111|usage": {
         "en": "Treatment of acute infectious diarrhoea of adults and children.\nPrevention and treatment of antibiotic-associated colitis and diarrhoea.\nAddition to vancomycin/metronidazole treatment to prevent recurrence of Clostridium difficile diseases.\nPrevention of tube-feeding associated diarrhoea.\nTreatment of irritable bowel syndrome.",
-        "km": "ការព្យាបាលរាគរូសស្រួចស្រាវដែលបណ្តាលមកពីការឆ្លងមេរោគ ចំពោះមនុស្សពេញវ័យ និងកុមារ។\nការការពារ និងព្យាបាលការរលាកពោះវៀនធំ និងរាគរូសដែលពាក់ព័ន្ធនឹងការប្រើថ្នាំអង់ទីប៊ីយោទិក។\nប្រើបន្ថែមជាមួយការព្យាបាលដោយ vancomycin/metronidazole ដើម្បីការពារការកើតឡើងវិញនៃជំងឺដែលបង្កដោយ Clostridium difficile។\nការការពាររាគរូសដែលពាក់ព័ន្ធនឹងការផ្តល់អាហារតាមបំពង់។\nការព្យាបាលរោគសញ្ញាពោះវៀនរំខាន (IBS)។"
+        "km": "ការព្យាបាលរាគរូសស្រួចស្រាវដែលបណ្តាលមកពីការឆ្លងមេរោគ ចំពោះមនុស្សពេញវ័យ និងកុមារ។\nការការពារ និងព្យាបាលការរលាកពោះវៀនធំ និងរាគរូសដែលពាក់ព័ន្ធនឹងការប្រើថ្នាំអង់ទីប៊ីយ៉ូទិក។\nប្រើបន្ថែមជាមួយការព្យាបាលដោយ vancomycin/metronidazole ដើម្បីការពារការកើតឡើងវិញនៃជំងឺដែលបង្កដោយ Clostridium difficile។\nការការពាររាគរូសដែលពាក់ព័ន្ធនឹងការផ្តល់អាហារតាមបំពង់។\nការព្យាបាលរោគសញ្ញាពោះវៀនរំខាន (IBS)។"
     },
     "a|11111|dosage": {
         "en": "<p>Oral route, 1 or 2 sachets, given once or twice daily.</p>",
@@ -233,7 +233,7 @@
     },
     "a|11118|usage": {
         "en": "Treatment of acute infectious diarrhoea of adults and children.\nPrevention and treatment of antibiotic-associated colitis and diarrhoea.\nAddition to vancomycin/metronidazole treatment to prevent recurrence of Clostridium difficile diseases.\nPrevention of tube-feeding associated diarrhoea.\nTreatment of irritable bowel syndrome.",
-        "km": "ការព្យាបាលរាគរូសស្រួចស្រាវដែលបណ្តាលមកពីការឆ្លងមេរោគ ចំពោះមនុស្សពេញវ័យ និងកុមារ។\nការការពារ និងព្យាបាលការរលាកពោះវៀនធំ និងរាគរូសដែលពាក់ព័ន្ធនឹងការប្រើថ្នាំអង់ទីប៊ីយោទិក។\nប្រើបន្ថែមជាមួយការព្យាបាលដោយ vancomycin/metronidazole ដើម្បីការពារការកើតឡើងវិញនៃជំងឺដែលបង្កដោយ Clostridium difficile។\nការការពាររាគរូសដែលពាក់ព័ន្ធនឹងការផ្តល់អាហារតាមបំពង់។\nការព្យាបាលរោគសញ្ញាពោះវៀនរំខាន (IBS)។"
+        "km": "ការព្យាបាលរាគរូសស្រួចស្រាវដែលបណ្តាលមកពីការឆ្លងមេរោគ ចំពោះមនុស្សពេញវ័យ និងកុមារ។\nការការពារ និងព្យាបាលការរលាកពោះវៀនធំ និងរាគរូសដែលពាក់ព័ន្ធនឹងការប្រើថ្នាំអង់ទីប៊ីយ៉ូទិក។\nប្រើបន្ថែមជាមួយការព្យាបាលដោយ vancomycin/metronidazole ដើម្បីការពារការកើតឡើងវិញនៃជំងឺដែលបង្កដោយ Clostridium difficile។\nការការពាររាគរូសដែលពាក់ព័ន្ធនឹងការផ្តល់អាហារតាមបំពង់។\nការព្យាបាលរោគសញ្ញាពោះវៀនរំខាន (IBS)។"
     },
     "a|11118|dosage": {
         "en": "<p>Oral route, 1 or 2 capsules, given once or twice daily.</p>",

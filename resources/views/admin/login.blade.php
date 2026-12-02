@@ -39,11 +39,6 @@
 
             <button class="btn btn--primary" type="submit" style="width:100%;padding:.7rem">Sign in</button>
         </form>
-
-        <p class="login__hint">
-            Seeded account: <strong>admin@sbglobal.test</strong> / <strong>password</strong><br>
-            Change this before deploying anywhere public.
-        </p>
     </div>
 </main>
 </body>
