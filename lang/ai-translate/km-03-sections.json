@@ -289,7 +289,7 @@
     },
     "p|376|cards.1.title": {
         "en": "Meet the yeast behind {brand}",
-        "km": "ស្គាល់ផ្សិតនៅពីក្រោយ {brand}"
+        "km": "ស្គាល់ប្រូបាយអូទិកប្រភេទផ្សិតនៅពីក្រោយ {brand}"
     },
     "p|376|cards.1.text": {
         "en": "Discover <em>Saccharomyces boulardii</em> CNCM I-745 and how it helps keep your gut microbiota in balance.",
@@ -601,7 +601,7 @@
     },
     "p|388|cards.1.title": {
         "en": "Meet the yeast behind {brand}",
-        "km": "ស្គាល់ផ្សិតនៅពីក្រោយ {brand}"
+        "km": "ស្គាល់ប្រូបាយអូទិកប្រភេទផ្សិតនៅពីក្រោយ {brand}"
     },
     "p|388|cards.1.text": {
         "en": "Discover <em>Saccharomyces boulardii</em> CNCM I-745 and how it helps keep your gut microbiota in balance.",
@@ -641,7 +641,7 @@
     },
     "p|403|title": {
         "en": "What makes our yeast different",
-        "km": "អ្វីដែលធ្វើឱ្យផ្សិតរបស់យើងខុសប្លែក"
+        "km": "អ្វីដែលធ្វើឱ្យប្រូបាយអូទិកប្រភេទផ្សិតនេះខុសប្លែក"
     },
     "p|403|items.0.title": {
         "en": "A yeast, not a bacterium",
